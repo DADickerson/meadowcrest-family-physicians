@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Insurance | Meadowcrest Family Physicians</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Insurance plans accepted at Meadowcrest Family Physicians, including Florida Blue, Humana, Medicare and TRICARE.">
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<link rel="stylesheet" href="css/uikit.min.css">
+	<link rel="stylesheet" href="css/layout.css">
+	<script src="js/uikit.min.js"></script>
+	<script src="js/uikit-icons.min.js"></script>
+	<script src="js/scripts.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Header
+================================================== -->
+<header class="site-header site-header--solid">
+	<div class="header-inner">
+		<a class="brand" href="index.html"><img src="images/meadow-blue-logo.png" alt="Meadowcrest Family Physicians" width="340" height="79"></a>
+		<nav class="main-nav" aria-label="Primary">
+			<a class="nav-link is-current" href="insurance.html">Insurance</a>
+			<a class="nav-link" href="#">Patient Portal</a>
+			<a class="nav-link" href="#">Bill Pay</a>
+			<a class="nav-link" href="schedule.html">Schedule</a>
+			<button class="menu-btn" type="button" uk-toggle="target: #offcanvas-nav" aria-label="Open menu">
+				<span class="menu-btn__label">Menu</span>
+				<span class="menu-btn__icon"><span uk-icon="icon: menu"></span></span>
+			</button>
+		</nav>
+	</div>
+</header>
+
+<!-- Offcanvas Menu -->
+<div id="offcanvas-nav" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<a href="index.html"><img src="images/meadow-logo.png" class="offcanvas-logo" alt="Meadowcrest Family Physicians"></a>
+		<ul class="offcanvas-nav">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="about.html">About Us</a>
+				<ul>
+					<li><a href="about.html">Our Story &amp; Locations</a></li>
+					<li><a href="about-team.html">Our Team</a></li>
+					<li><a href="about-careers.html">Careers</a></li>
+				</ul>
+			</li>
+			<li><a href="services.html">Services</a>
+				<ul>
+					<li><a href="primarycare.html">Primary Care</a></li>
+					<li><a href="dermatology.html">Dermatology</a></li>
+					<li><a href="imaging.html">Onsite Services</a></li>
+					<li><a href="onsite-chronic-disease.html">Chronic Disease</a></li>
+					<li><a href="onsite-services-xray.html">Imaging (X-Ray / DEXA)</a></li>
+					<li><a href="onsite-services-bloodtesting.html">Blood Testing</a></li>
+					<li><a href="onsite-services-vascularlab.html">Vascular Lab</a></li>
+					<li><a href="onsite-services-lession.html">Lesion Removal</a></li>
+				</ul>
+			</li>
+			<li><a href="blog-news.html">News &amp; Stories</a></li>
+			<li><a href="insurance.html">Insurance</a></li>
+			<li><a href="#">Patient Portal</a></li>
+			<li><a href="#">Bill Pay</a></li>
+			<li><a href="schedule.html">Schedule</a></li>
+		</ul>
+		<p class="offcanvas-contact">1250 N Vantage Point Dr<br>Crystal River, FL 34429<br><a href="tel:+13527950644">(352) 795-0644</a><br>Mon&ndash;Fri, 8am&ndash;5pm</p>
+	</div>
+</div>
+
+<main id="main">
+
+<!-- Insurance
+================================================== -->
+<section class="section">
+	<div class="wrap media-text">
+		<div class="media-text__img"><img src="images/home-section.jpg" alt="Meadowcrest front desk staff helping patients" style="object-position:30% center;"></div>
+		<div>
+			<span class="eyebrow">Insurance &amp; Billing</span>
+			<h1>Insurance We Accept</h1>
+			<span class="rule"></span>
+			<p>We work with many major insurance plans, including Medicare, so you can focus on your health instead of paperwork. If you have questions about your coverage, send us a note and our billing team will get back to you.</p>
+			<ul class="faq" uk-accordion="multiple: false">
+				<li class="uk-open">
+					<a class="uk-accordion-title" href="#"><span class="num-circle" aria-hidden="true"></span><span>Accepted Insurance Providers</span></a>
+					<div class="uk-accordion-content">
+			<div class="logo-grid">
+				<div><img src="images/Florida-Blue-logo.png" alt="Florida Blue" loading="lazy"></div>
+				<div><img src="images/Humana-logo.png" alt="Humana" loading="lazy"></div>
+				<div><img src="images/Medicare-Emblem-1024x576.png" alt="Medicare" loading="lazy"></div>
+				<div><img src="images/US-TRICARE-Logo.svg" alt="TRICARE" loading="lazy"></div>
+			</div>
+						<ul class="check-list" style="margin-top:18px;">
+							<li>Florida Blue</li><li>Humana</li><li>Medicare</li><li>TRICARE</li>
+							<li>Plan name</li><li>Plan name</li>
+						</ul>
+						<p class="form-note">Plans change often&mdash;please call (352) 795-0644 to confirm your coverage before your visit.</p>
+					</div>
+				</li>
+			</ul>
+			<h3 style="margin-top:34px;">Have a coverage question?</h3>
+
+			<form class="form-grid" action="thank-you.html" method="get">
+				<div><label for="f-first">First Name</label><input id="f-first" name="first" class="field" type="text" placeholder="First Name" autocomplete="given-name" required></div>
+				<div><label for="f-last">Last Name</label><input id="f-last" name="last" class="field" type="text" placeholder="Last Name" autocomplete="family-name" required></div>
+				<div><label for="f-phone">Phone Number</label><input id="f-phone" name="phone" class="field" type="tel" placeholder="Phone Number" autocomplete="tel" required></div>
+				<div><label for="f-email">Email Address</label><input id="f-email" name="email" class="field" type="email" placeholder="Email Address" autocomplete="email"></div>
+				<div class="full"><label for="f-sel">Insurance provider</label><select id="f-sel" name="topic" class="field"><option value="" selected disabled>Insurance provider</option><option>Florida Blue</option><option>Humana</option><option>Medicare</option><option>TRICARE</option><option>Other</option></select></div>
+				<div class="full"><label for="f-msg">Your question</label><textarea id="f-msg" name="message" class="field" placeholder="Your question"></textarea></div>
+				<div class="full"><button type="submit" class="btn">Submit Request</button>
+				<p class="form-note">Please don&rsquo;t include sensitive medical details. For emergencies, call 911.</p></div>
+			</form>
+		</div>
+	</div>
+</section>
+
+</main>
+
+<!-- Footer
+================================================== -->
+<footer class="site-footer">
+	<div class="footer-grid">
+		<a class="footer-map" href="https://www.google.com/maps/search/?api=1&query=1250+N+Vantage+Point+Dr+Crystal+River+FL+34429" target="_blank" rel="noopener" aria-label="Open map to Meadowcrest Family Physicians">
+			<img src="images/map-placeholder.jpg" alt="Map of Meadowcrest locations in Crystal River" loading="lazy" width="477" height="452">
+		</a>
+		<div>
+			<img src="images/meadow-logo.png" alt="Meadowcrest Family Physicians" class="footer-logo" loading="lazy">
+			<p class="footer-contact">
+				1250 N Vantage Point Dr,<br>
+				Crystal River, FL 34429<br>
+				Hours: Mon&ndash;Fri, 8am &ndash; 5pm<br>
+				Phone: <a href="tel:+13527950644">(352) 795-0644</a>
+			</p>
+		</div>
+		<div class="footer-links">
+			<div>
+				<h4>About Us</h4>
+				<ul>
+					<li><a href="about.html">Our Story</a></li>
+					<li><a href="about-team.html">Our Team</a></li>
+					<li><a href="about-careers.html">Careers</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Services</h4>
+				<ul>
+					<li><a href="primarycare.html">Primary Care</a></li>
+					<li><a href="dermatology.html">Dermatology</a></li>
+					<li><a href="imaging.html">Onsite Services</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Schedule</h4>
+				<ul>
+					<li><a href="schedule.html">Request an Appointment</a></li>
+					<li><a href="#">Message Us on Klara</a></li>
+					<li><a href="tel:+13527950644">Call (352) 795-0644</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Locations</h4>
+				<ul>
+					<li><a href="about.html#locations">Main Office</a></li>
+					<li><a href="about.html#locations">Annex Office</a></li>
+					<li><a href="about.html#locations">Lab &amp; Acute Care</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Patient Portal</h4>
+				<ul>
+					<li><a href="#">Portal Login</a></li>
+					<li><a href="insurance.html">Insurance</a></li>
+					<li><a href="blog-news.html">News &amp; Stories</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Bill Pay</h4>
+				<ul>
+					<li><a href="#">Pay Online</a></li>
+					<li><a href="insurance.html">Accepted Insurance</a></li>
+					<li><a href="schedule.html">Contact Us</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="footer-bottom">
+		<span>&copy; <span data-year>2026</span> Meadowcrest Family Physicians. All rights reserved.</span>
+		<span>In a medical emergency, call 911.</span>
+	</div>
+</footer>
+
+</body>
+</html>

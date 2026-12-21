@@ -1,0 +1,13 @@
+/*
+Theme Name: Meadowcrest Family Physicians
+Theme URI: https://frankelagency.com
+Author: Darius Dickerson
+Description: Custom theme for Meadowcrest Family Physicians (Crystal River, FL). Pages are built from ACF Pro flexible-content sections that match the approved design. Requires Advanced Custom Fields PRO 6.0 or newer.
+Version: 1.0.0
+Requires at least: 6.3
+Requires PHP: 7.4
+License: Proprietary
+Text Domain: meadowcrest
+*/
+
+/* All site styles live in assets/css/layout.css (loaded after UIkit). */

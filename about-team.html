@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Our Team | Meadowcrest Family Physicians</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Meet Dr. Jimmy Dickert and the Meadowcrest Family Physicians care team.">
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<link rel="stylesheet" href="css/uikit.min.css">
+	<link rel="stylesheet" href="css/layout.css">
+	<script src="js/uikit.min.js"></script>
+	<script src="js/uikit-icons.min.js"></script>
+	<script src="js/scripts.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Header
+================================================== -->
+<header class="site-header site-header--solid">
+	<div class="header-inner">
+		<a class="brand" href="index.html"><img src="images/meadow-blue-logo.png" alt="Meadowcrest Family Physicians" width="340" height="79"></a>
+		<nav class="main-nav" aria-label="Primary">
+			<a class="nav-link" href="insurance.html">Insurance</a>
+			<a class="nav-link" href="#">Patient Portal</a>
+			<a class="nav-link" href="#">Bill Pay</a>
+			<a class="nav-link" href="schedule.html">Schedule</a>
+			<button class="menu-btn" type="button" uk-toggle="target: #offcanvas-nav" aria-label="Open menu">
+				<span class="menu-btn__label">Menu</span>
+				<span class="menu-btn__icon"><span uk-icon="icon: menu"></span></span>
+			</button>
+		</nav>
+	</div>
+</header>
+
+<!-- Offcanvas Menu -->
+<div id="offcanvas-nav" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<a href="index.html"><img src="images/meadow-logo.png" class="offcanvas-logo" alt="Meadowcrest Family Physicians"></a>
+		<ul class="offcanvas-nav">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="about.html">About Us</a>
+				<ul>
+					<li><a href="about.html">Our Story &amp; Locations</a></li>
+					<li><a href="about-team.html">Our Team</a></li>
+					<li><a href="about-careers.html">Careers</a></li>
+				</ul>
+			</li>
+			<li><a href="services.html">Services</a>
+				<ul>
+					<li><a href="primarycare.html">Primary Care</a></li>
+					<li><a href="dermatology.html">Dermatology</a></li>
+					<li><a href="imaging.html">Onsite Services</a></li>
+					<li><a href="onsite-chronic-disease.html">Chronic Disease</a></li>
+					<li><a href="onsite-services-xray.html">Imaging (X-Ray / DEXA)</a></li>
+					<li><a href="onsite-services-bloodtesting.html">Blood Testing</a></li>
+					<li><a href="onsite-services-vascularlab.html">Vascular Lab</a></li>
+					<li><a href="onsite-services-lession.html">Lesion Removal</a></li>
+				</ul>
+			</li>
+			<li><a href="blog-news.html">News &amp; Stories</a></li>
+			<li><a href="insurance.html">Insurance</a></li>
+			<li><a href="#">Patient Portal</a></li>
+			<li><a href="#">Bill Pay</a></li>
+			<li><a href="schedule.html">Schedule</a></li>
+		</ul>
+		<p class="offcanvas-contact">1250 N Vantage Point Dr<br>Crystal River, FL 34429<br><a href="tel:+13527950644">(352) 795-0644</a><br>Mon&ndash;Fri, 8am&ndash;5pm</p>
+	</div>
+</div>
+
+<main id="main">
+
+<!-- Provider bio
+================================================== -->
+<section class="section">
+	<div class="wrap media-text">
+		<div class="media-text__img media-text__img--portrait"><img src="images/Jim_Dickert_01.jpg" alt="Dr. Jimmy Dickert, DO"></div>
+		<div>
+			<span class="eyebrow">Founder &middot; Family Medicine</span>
+			<h1>Jimmy Dickert, DO</h1>
+			<span class="rule"></span>
+			<p>Dr. Jimmy Dickert opened Meadowcrest Family Physicians in Crystal River in 1998 with a simple goal: give Citrus County families a doctor&rsquo;s office that feels like family. More than 25 years later, he still leads the practice alongside the next generation of Dickerts and a growing team of physicians, physician assistants and nurse practitioners.</p>
+			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut.</p>
+			<div class="btn-row"><a href="schedule.html" class="btn">Schedule With Dr. Dickert</a></div>
+		</div>
+	</div>
+</section>
+
+<!-- Team slider
+================================================== -->
+<section class="section band-muted">
+	<div class="wrap">
+		<div class="section-head">
+			<h2>Meet the Rest of Our Team</h2>
+			<span class="rule center"></span>
+			<p>Physicians, physician assistants and nurse practitioners who bring decades of combined experience to every visit.</p>
+		</div>
+		
+	<ul class="filter-bar" data-filter-target="#team-slider">
+		<li><button type="button" data-filter="all" class="is-active">All</button></li>
+		<li><button type="button" data-filter="md">MD / DO</button></li>
+		<li><button type="button" data-filter="pa-c">PA-C</button></li>
+		<li><button type="button" data-filter="aprn">APRN</button></li>
+	</ul>
+		<div class="slider-shell" uk-slider="finite: true">
+			<div class="uk-slider-container">
+				<ul class="uk-slider-items uk-grid uk-grid-small" id="team-slider">
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="md"><a class="person-card" href="about-team.html"><img src="images/Alex_Dickert_01.jpg" alt="Alex Dickert, MD" loading="lazy"><div class="person-card__name">Alex Dickert<small>MD</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="md"><a class="person-card" href="about-team.html"><img src="images/Ryan_Dickert_01.jpg" alt="Ryan Dickert, MD" loading="lazy"><div class="person-card__name">Ryan Dickert<small>MD</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="md"><a class="person-card" href="about-team.html"><img src="images/Coty_Tino_01.jpg" alt="Coty Tino, MD" loading="lazy"><div class="person-card__name">Coty Tino<small>MD</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="md"><a class="person-card" href="about-team.html"><img src="images/Josef_Plum_02.jpg" alt="Josef Plum, MD" loading="lazy"><div class="person-card__name">Josef Plum<small>MD</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="pa-c"><a class="person-card" href="about-team.html"><img src="images/Robbie_Bradley_02.jpg" alt="Robbie Bradley, PA-C" loading="lazy"><div class="person-card__name">Robbie Bradley<small>PA-C</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="pa-c"><a class="person-card" href="about-team.html"><img src="images/jenn-yoho.jpg" alt="Jennifer Yoho, PA-C" loading="lazy"><div class="person-card__name">Jennifer Yoho<small>PA-C</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="pa-c"><a class="person-card" href="about-team.html"><img src="images/Caitlin_Carroll_01.jpg" alt="Caitlin Carroll, PA-C" loading="lazy"><div class="person-card__name">Caitlin Carroll<small>PA-C</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="pa-c"><a class="person-card" href="about-team.html"><img src="images/Kaitlyn_Dickert_01.jpg" alt="Kaitlyn Dickert, PA-C" loading="lazy"><div class="person-card__name">Kaitlyn Dickert<small>PA-C</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="aprn"><a class="person-card" href="about-team.html"><img src="images/Meghan_Trenary_01.jpg" alt="Meghan Trenary, APRN" loading="lazy"><div class="person-card__name">Meghan Trenary<small>APRN</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="aprn"><a class="person-card" href="about-team.html"><img src="images/Jami_Simmons.jpg" alt="Jami Simmens, APRN" loading="lazy"><div class="person-card__name">Jami Simmens<small>APRN</small></div></a></li>
+		<li class="uk-width-1-2 uk-width-1-4@m" data-tags="aprn"><a class="person-card" href="about-team.html"><img src="images/Jeri_Anderson_01.jpg" alt="Jeri Anderson, APRN" loading="lazy"><div class="person-card__name">Jeri Anderson<small>APRN</small></div></a></li>
+				</ul>
+			</div>
+			<div class="slider-controls">
+				<ul class="uk-slider-nav dotnav"></ul>
+				<div class="arrow-row">
+					<a class="arrow-btn" href="#" uk-slider-item="previous" aria-label="Previous"><span uk-icon="icon: chevron-left"></span></a>
+					<a class="arrow-btn" href="#" uk-slider-item="next" aria-label="Next"><span uk-icon="icon: chevron-right"></span></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Call to action
+================================================== -->
+<section class="cta-band" style="background-image:url('images/home-section.jpg');">
+	<div class="wave wave--top" aria-hidden="true"><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="transform:scaleY(-1)"><path d="M0,101.16 C120.2,-38.97 211.06,259.05 500,27.14 L500,150 L0,150 Z" fill="#A3E0EB"/><path d="M0,101.16 C120.2,-38.97 211.06,259.05 500,27.14 L500,150 L0,150 Z" fill="#fff" transform="translate(0 11)"/></svg></div>
+	<div class="wrap cta-band__inner">
+		<div class="blue-card">
+			<h2>Need to See a Medical Provider?</h2>
+			<span class="rule center"></span>
+			<p>Let&rsquo;s get you in to see one of Citrus County&rsquo;s best physicians.</p>
+			<a href="schedule.html" class="btn btn--on-blue">Schedule</a>
+		</div>
+	</div>
+	
+</section>
+
+</main>
+
+<!-- Footer
+================================================== -->
+<footer class="site-footer">
+	<div class="footer-grid">
+		<a class="footer-map" href="https://www.google.com/maps/search/?api=1&query=1250+N+Vantage+Point+Dr+Crystal+River+FL+34429" target="_blank" rel="noopener" aria-label="Open map to Meadowcrest Family Physicians">
+			<img src="images/map-placeholder.jpg" alt="Map of Meadowcrest locations in Crystal River" loading="lazy" width="477" height="452">
+		</a>
+		<div>
+			<img src="images/meadow-logo.png" alt="Meadowcrest Family Physicians" class="footer-logo" loading="lazy">
+			<p class="footer-contact">
+				1250 N Vantage Point Dr,<br>
+				Crystal River, FL 34429<br>
+				Hours: Mon&ndash;Fri, 8am &ndash; 5pm<br>
+				Phone: <a href="tel:+13527950644">(352) 795-0644</a>
+			</p>
+		</div>
+		<div class="footer-links">
+			<div>
+				<h4>About Us</h4>
+				<ul>
+					<li><a href="about.html">Our Story</a></li>
+					<li><a href="about-team.html">Our Team</a></li>
+					<li><a href="about-careers.html">Careers</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Services</h4>
+				<ul>
+					<li><a href="primarycare.html">Primary Care</a></li>
+					<li><a href="dermatology.html">Dermatology</a></li>
+					<li><a href="imaging.html">Onsite Services</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Schedule</h4>
+				<ul>
+					<li><a href="schedule.html">Request an Appointment</a></li>
+					<li><a href="#">Message Us on Klara</a></li>
+					<li><a href="tel:+13527950644">Call (352) 795-0644</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Locations</h4>
+				<ul>
+					<li><a href="about.html#locations">Main Office</a></li>
+					<li><a href="about.html#locations">Annex Office</a></li>
+					<li><a href="about.html#locations">Lab &amp; Acute Care</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Patient Portal</h4>
+				<ul>
+					<li><a href="#">Portal Login</a></li>
+					<li><a href="insurance.html">Insurance</a></li>
+					<li><a href="blog-news.html">News &amp; Stories</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Bill Pay</h4>
+				<ul>
+					<li><a href="#">Pay Online</a></li>
+					<li><a href="insurance.html">Accepted Insurance</a></li>
+					<li><a href="schedule.html">Contact Us</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="footer-bottom">
+		<span>&copy; <span data-year>2026</span> Meadowcrest Family Physicians. All rights reserved.</span>
+		<span>In a medical emergency, call 911.</span>
+	</div>
+</footer>
+
+</body>
+</html>
